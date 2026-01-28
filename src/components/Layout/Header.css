@@ -1,0 +1,102 @@
+/* src/components/Layout/Header.css */
+.app-header {
+    background-color: #ffffff;
+    padding: 0 25px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    height: 64px; /* Standard header height */
+    display: flex;
+    align-items: center;
+    position: sticky; /* Make header sticky */
+    top: 0;
+    z-index: 1000; /* Ensure it's above other content */
+  }
+  
+  .header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+  }
+  
+  .logo {
+    font-size: 22px;
+    font-weight: 600;
+    color: #333;
+    text-decoration: none;
+  }
+  
+  .logo:hover {
+    color: #007bff;
+  }
+  
+  .app-nav {
+    display: flex;
+    gap: 25px; /* Spacing between nav links */
+  }
+  
+  .nav-link {
+    font-size: 15px;
+    color: #555;
+    text-decoration: none;
+    padding: 8px 0;
+    position: relative;
+    transition: color 0.2s ease;
+  }
+  
+  .nav-link:hover {
+    color: #007bff;
+  }
+  
+  .nav-link::after { /* Underline effect for active/hover */
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: #007bff;
+    transition: width 0.3s ease;
+  }
+  
+  .nav-link:hover::after,
+  .nav-link.active::after { /* You'd add 'active' class with NavLink from react-router-dom for active state */
+    width: 100%;
+  }
+  
+  .nav-link.disabled-link {
+    color: #aaa;
+    cursor: not-allowed;
+  }
+  .nav-link.disabled-link:hover {
+    color: #aaa;
+  }
+  .nav-link.disabled-link::after {
+    display: none;
+  }
+  
+  
+  .header-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+  
+  .user-greeting {
+    font-size: 14px;
+    color: #555;
+  }
+  
+  .logout-button {
+    background-color: #dc3545; /* Red for logout */
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+  }
+  
+  .logout-button:hover {
+    background-color: #c82333; /* Darker red on hover */
+  }

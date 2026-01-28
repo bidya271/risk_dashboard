@@ -1,0 +1,26 @@
+// Example App.js integration - Update your existing App.js with these additions
+import React from 'react';
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import Navigation from './components/Navigation';
+import DashboardPage from './pages/DashboardPage';
+import CaseManagementPage from './pages/CaseManagementPage';
+import './App.css';
+
+function App() {
+  return (
+    <Router>
+      <div className="App">
+        <Navigation />
+        <main className="main-content">
+          <Routes>
+            <Route path="/" element={<DashboardPage />} />
+            <Route path="/case-management" element={<CaseManagementPage />} />
+            {/* Add other existing routes here */}
+          </Routes>
+        </main>
+      </div>
+    </Router>
+  );
+}
+
+export default App;

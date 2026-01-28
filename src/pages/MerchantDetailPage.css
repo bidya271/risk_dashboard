@@ -1,0 +1,293 @@
+/* src/pages/MerchantDetailPage.css */
+.merchant-detail-page {
+    padding: 25px;
+    background-color: #f0f2f5;
+  }
+  
+  .page-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 25px;
+  }
+  
+  .page-header h2 {
+    margin: 0 0 0 15px; /* Remove default margin and add left margin */
+    font-size: 24px;
+    color: #333;
+    font-weight: 600;
+  }
+  
+  .back-link {
+    color: #007bff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 8px 12px;
+    border-radius: 4px;
+    background-color: #e9ecef;
+    transition: background-color 0.2s ease;
+  }
+  
+  .back-link:hover {
+    background-color: #dde2e6;
+  }
+  
+  .details-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); /* Responsive columns */
+    gap: 25px;
+  }
+  
+  .detail-card {
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    padding: 25px;
+  }
+  
+  .detail-card h3 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 18px;
+    color: #333;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+  }
+  
+  .detail-card h4 {
+      margin-top: 20px;
+      margin-bottom: 15px;
+      font-size: 16px;
+      color: #444;
+  }
+  .detail-card h4:first-child {
+      margin-top: 0;
+  }
+  
+  .info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* For content within info card */
+      gap: 10px 20px; /* Row gap, Column gap */
+  }
+  
+  .info-grid p {
+    margin: 5px 0;
+    font-size: 14px;
+    color: #555;
+    line-height: 1.6;
+  }
+  .info-grid p strong {
+    color: #333;
+    min-width: 120px; /* For alignment if desired */
+    display: inline-block;
+  }
+  
+  .inline-action-button {
+    margin-left: 10px;
+    padding: 4px 8px;
+    font-size: 12px;
+    border: 1px solid #007bff;
+    color: #007bff;
+    background-color: transparent;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+  .inline-action-button:hover {
+    background-color: #007bff;
+    color: white;
+  }
+  
+  .risk-tag { /* Copied from DashboardPage.css - consider globalizing if used more */
+      padding: 4px 8px;
+      border-radius: 4px;
+      font-size: 12px;
+      color: white;
+      text-transform: capitalize;
+      font-weight: 500;
+      margin-left: 5px; /* Space from "Risk Tag:" label */
+  }
+  .risk-tag-high { background-color: #dc3545; }
+  .risk-tag-medium { background-color: #ffc107; color: #333; }
+  .risk-tag-low { background-color: #28a745; }
+  
+  .status-yes { color: #28a745; font-weight: bold; }
+  .status-no { color: #dc3545; font-weight: bold; }
+  .status-ok { color: #17a2b8; font-style: italic; margin-top: 10px; }
+  
+  .recommendation-details p {
+      font-size: 15px;
+      margin-bottom: 15px;
+  }
+  
+  .action-button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s ease, opacity 0.2s ease;
+    margin-right: 10px;
+  }
+  .action-button.approve-button {
+    background-color: #28a745; /* Green */
+    color: white;
+  }
+  .action-button.approve-button:hover {
+    background-color: #218838;
+  }
+  .action-button.override-button {
+    background-color: #ffc107; /* Yellow */
+    color: #333;
+  }
+  .action-button.override-button:hover {
+    background-color: #e0a800;
+  }
+   .action-button.cancel-button {
+    background-color: #6c757d; /* Grey */
+    color: white;
+  }
+  .action-button.cancel-button:hover {
+    background-color: #5a6268;
+  }
+  
+  
+  .override-form .form-group {
+    margin-bottom: 15px;
+  }
+  .override-form label {
+    display: block;
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 6px;
+  }
+  .override-form input[type="number"],
+  .override-form textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+    box-sizing: border-box;
+  }
+   .override-form textarea {
+      resize: vertical;
+   }
+  
+  .full-width-card {
+    grid-column: 1 / -1; /* Make card span all columns */
+  }
+  
+  .charts-placeholder {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    min-height: 150px;
+    background-color: #f9f9f9;
+    border: 1px dashed #ddd;
+    border-radius: 4px;
+    padding: 20px;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  .chart-placeholder {
+    flex: 1;
+    min-width: 200px;
+    text-align: center;
+    color: #888;
+    font-style: italic;
+    padding: 20px;
+    border: 1px solid #eee;
+    background-color: #fff;
+  }
+  
+  /* Audit Log Table (similar to dashboard but can be specific) */
+  .audit-log-card .table-responsive {
+      max-height: 300px; /* Example max height for scrollable audit log */
+      overflow-y: auto;
+  }
+  .audit-table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  .audit-table th,
+  .audit-table td {
+    padding: 10px 12px;
+    text-align: left;
+    border-bottom: 1px solid #e0e0e0;
+    font-size: 13px;
+  }
+  .audit-table th {
+    background-color: #f8f9fa;
+    font-weight: 600;
+  }
+  
+  /* Modal Styles */
+  .modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0,0,0,0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1001; /* Above header */
+  }
+  .modal-content {
+    background-color: white;
+    padding: 25px 30px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    width: 100%;
+    max-width: 500px;
+  }
+  .modal-content h3 {
+    margin-top: 0;
+    margin-bottom: 20px;
+  }
+  .modal-content .form-group input,
+  .modal-content .form-group select,
+  .modal-content .form-group textarea {
+    width: 100%;
+    box-sizing: border-box;
+  }
+  .modal-actions {
+    margin-top: 25px;
+    text-align: right;
+  }
+  .modal-actions .action-button {
+    margin-left: 10px;
+  }
+  
+  .loading-message, .error-message-container {
+      text-align: center;
+      padding: 50px 20px;
+      font-size: 18px;
+      color: #555;
+  }
+  .error-message-container h2 {
+      color: #dc3545;
+  }
+  .button-link { /* For "Back to Dashboard" on error page */
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 20px;
+      background-color: #007bff;
+      color: white;
+      text-decoration: none;
+      border-radius: 4px;
+  }
+  /* src/pages/MerchantDetailPage.css - Add this */
+
+.chart-wrapper-detail {
+  height: 300px; /* Adjust height as needed */
+  position: relative;
+}
+.chart-wrapper-detail {
+  height: 300px; /* Adjust height as needed */
+  position: relative;
+  margin-top: 20px;
+}

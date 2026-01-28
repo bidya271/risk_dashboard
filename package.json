@@ -1,0 +1,67 @@
+{
+  "name": "risk_dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@testing-library/dom": "^10.4.0",
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.3.0",
+    "@testing-library/user-event": "^13.5.0",
+    "axios": "^1.10.0",
+    "chart.js": "^4.4.9",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "jspdf": "^3.0.1",
+    "jspdf-autotable": "^5.0.2",
+    "lucide-react": "^0.513.0",
+    "react": "^19.1.0",
+    "react-chartjs-2": "^5.3.0",
+    "react-dom": "^19.1.0",
+    "react-router-dom": "^7.6.2",
+    "react-scripts": "5.0.1",
+    "better-sqlite3": "^8.7.0",
+    "sqlite3": "^5.1.7",
+    "web-vitals": "^2.1.4"
+  },
+  "proxy": "http://localhost:53754",
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject",
+    "case-server": "node backend/case-server.js",
+    "case-server-alt": "node backend/case-server-better-sqlite.js",
+    "setup-cases": "node setup-case-management.js",
+    "setup-cases-alt": "node setup-case-management-better-sqlite.js",
+    "test-api": "node test-case-api.js",
+    "add-sample-data": "node add-sample-data.js",
+    "test-integration": "node quick-test-integration.js",
+    "create-demo": "node create-demo-cases.js",
+    "update-financial": "node update-schema-financial.js && node update-merchant-mapping.js",
+    "monitor": "python3 threshold_monitor.py",
+    "simulate": "python3 threshold_monitor.py --simulate"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.4",
+    "tailwindcss": "^4.1.8"
+  }
+}

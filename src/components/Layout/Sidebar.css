@@ -1,0 +1,154 @@
+/* src/components/Layout/Sidebar.css */
+.app-sidebar {
+    width: 260px; /* Expanded width */
+    background-color: #2c3e50;
+    color: #ecf0f1;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding-top: 64px; /* Header height */
+    box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+    overflow-y: auto;
+    transition: width 0.3s ease; /* Smooth transition for width change */
+    z-index: 999;
+    display: flex; /* Use flex to position toggle button at bottom */
+    flex-direction: column; /* Stack nav and toggle button */
+  }
+  
+  .app-sidebar.collapsed {
+    width: 70px; /* Collapsed width */
+  }
+  
+  .app-sidebar.collapsed .sidebar-section-title,
+  .app-sidebar.collapsed .sidebar-title {
+    display: none; /* Hide section titles and main title when collapsed */
+  }
+  
+  .app-sidebar.collapsed .sidebar-link {
+      justify-content: center; /* Center icon */
+  }
+  
+  .sidebar-header-toggle {
+      display: flex;
+      align-items: center;
+      justify-content: space-between; /* Pushes title left, button right */
+      padding: 10px 15px; /* Adjust padding as needed */
+      border-bottom: 1px solid #34495e; /* Separator line */
+      min-height: 30px; /* Ensure it has some height */
+  }
+  .app-sidebar.collapsed .sidebar-header-toggle {
+      justify-content: center; /* Center toggle button when collapsed */
+  }
+  
+  
+  .sidebar-title {
+      font-size: 16px;
+      font-weight: 600;
+      color: #ecf0f1;
+  }
+  
+  .sidebar-toggle-button {
+    background: none;
+    border: none;
+    color: #bdc3c7;
+    font-size: 20px; /* Adjust size of toggle icon */
+    cursor: pointer;
+    padding: 5px 10px;
+    border-radius: 4px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+  .sidebar-toggle-button:hover {
+    background-color: #34495e;
+    color: #ffffff;
+  }
+  .app-sidebar.collapsed .sidebar-toggle-button {
+    /* Styles for when button is centered (when sidebar title is hidden) */
+  }
+  
+  .toggle-icon {
+    display: inline-block; /* Ensures it's treated like a block for transforms if needed */
+  }
+  
+  
+  .sidebar-nav {
+    padding: 15px 0;
+    flex-grow: 1; /* Allow nav to take available space */
+    overflow-y: auto; /* Scroll nav independently if needed */
+  }
+  
+  .sidebar-section {
+    margin-bottom: 15px;
+  }
+  
+  .sidebar-section-title {
+    font-size: 11px;
+    font-weight: 600;
+    color: #95a5a6;
+    padding: 0 15px 8px 15px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    white-space: nowrap; /* Prevent wrapping */
+    overflow: hidden; /* Hide if parent is too small */
+  }
+  
+  .sidebar-menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .sidebar-link {
+    display: flex;
+    align-items: center;
+    padding: 10px 15px; /* Adjusted padding */
+    color: #bdc3c7;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background-color 0.2s ease, color 0.2s ease, padding-left 0.3s ease; /* Added padding-left transition */
+    border-left: 3px solid transparent;
+    white-space: nowrap; /* Prevent link text from wrapping */
+    overflow: hidden; /* Hide text if parent is too small */
+  }
+  
+  .app-sidebar.collapsed .sidebar-link {
+    padding-left: 0; /* Remove left padding for icon centering if needed */
+    padding-right: 0;
+    justify-content: center; /* Center icon */
+  }
+  
+  
+  .sidebar-link:hover {
+    background-color: #34495e;
+    color: #ffffff;
+  }
+  
+  .sidebar-link.active {
+    background-color: #34495e;
+    color: #ffffff;
+    border-left-color: #3498db;
+    font-weight: 600;
+  }
+  .app-sidebar.collapsed .sidebar-link.active {
+      border-left-width: 3px; /* Ensure border is still visible */
+      /* Or adjust active state for collapsed view, e.g., just background */
+  }
+  
+  
+  .sidebar-icon {
+    margin-right: 10px; /* Space between icon and text */
+    font-size: 18px;
+    width: 24px; /* Fixed width for alignment */
+    min-width: 24px; /* Ensure it doesn't shrink */
+    text-align: center;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: margin-right 0.3s ease;
+  }
+  
+  .app-sidebar.collapsed .sidebar-icon {
+    margin-right: 0; /* No margin when text is hidden */
+    font-size: 20px; /* Optionally make icon slightly larger */
+  }

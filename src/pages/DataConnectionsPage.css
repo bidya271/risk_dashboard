@@ -1,0 +1,147 @@
+/* src/pages/DataConnectionsPage.css */
+.data-connections-page {
+    padding: 25px;
+    background-color: #f0f2f5;
+  }
+  
+  .page-header-alt { /* Shared with ConfigurationPage, could be globalized */
+    margin-bottom: 25px;
+  }
+  .page-header-alt h2 {
+    font-size: 24px;
+    color: #333;
+    font-weight: 600;
+    margin: 0 0 5px 0;
+  }
+  .page-description {
+      font-size: 15px;
+      color: #666;
+      margin-top: 0;
+  }
+  
+  .card { /* General card styling from previous pages */
+      background-color: #ffffff;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+      margin-bottom: 25px;
+      padding: 25px;
+  }
+  
+  .connections-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); /* Responsive cards */
+    gap: 25px;
+  }
+  
+  .connection-card {
+    /* Uses .card styling */
+  }
+  
+  .connection-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 15px;
+  }
+  
+  .connection-name {
+    font-size: 18px;
+    color: #333;
+    margin: 0;
+    font-weight: 600;
+  }
+  
+  .connection-status-badge {
+    padding: 5px 12px;
+    border-radius: 15px; /* Pill shape */
+    font-size: 12px;
+    font-weight: bold;
+    color: white;
+    white-space: nowrap;
+  }
+  
+  .status-connected { background-color: #28a745; } /* Green */
+  .status-not-connected { background-color: #ffc107; color: #333; } /* Yellow */
+  .status-error { background-color: #dc3545; } /* Red */
+  .status-pending { background-color: #17a2b8; } /* Teal */
+  
+  .connection-type {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 10px;
+  }
+  .connection-type strong {
+      color: #333;
+  }
+  
+  .connection-details {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 10px;
+    line-height: 1.5;
+  }
+  .connection-details strong {
+      display: block;
+      color: #333;
+      margin-bottom: 4px;
+  }
+  .connection-details p {
+      margin: 0;
+      padding-left: 5px; /* Indent actual details slightly */
+      border-left: 2px solid #eee;
+  }
+  
+  
+  .connection-last-checked {
+    font-size: 12px;
+    color: #777;
+    margin-bottom: 15px;
+    font-style: italic;
+  }
+  .connection-last-checked strong {
+      font-style: normal;
+  }
+  
+  .connection-actions {
+    margin-top: 15px;
+    text-align: right;
+  }
+  
+  .action-button { /* General styling, ensure consistency or make global */
+    padding: 8px 15px;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s ease, opacity 0.2s ease;
+    margin-left: 10px;
+  }
+  .action-button.test-button {
+    background-color: #007bff;
+    color: white;
+  }
+  .action-button.test-button:hover:not(:disabled) {
+    background-color: #0056b3;
+  }
+  .action-button.test-button:disabled {
+    background-color: #a0cfff;
+    cursor: not-allowed;
+  }
+  
+  .action-button.configure-button { /* Style for future configure button */
+    background-color: #6c757d; /* Grey */
+    color: white;
+  }
+   .action-button.configure-button:hover:not(:disabled) {
+    background-color: #5a6268;
+  }
+  
+  .loading-message { /* From previous pages */
+      text-align: center;
+      padding: 50px 20px;
+      font-size: 18px;
+      color: #555;
+  }
